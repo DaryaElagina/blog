@@ -211,7 +211,7 @@ export default function Hackathons() {
           Дипломы и сертификаты
         </h2>
         <p className="mb-8 max-w-2xl text-base leading-7 text-gray-600 dark:text-gray-300">
-          Документы об участии и результатах команды за шесть лет.
+          Документы об участии и результатах команды.
         </p>
         <DocumentCarousel items={hackathonDocuments} />
       </section>
