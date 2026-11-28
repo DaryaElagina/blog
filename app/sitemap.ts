@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { allBlogs } from 'contentlayer/generated'
 import siteMetadata from '@/data/siteMetadata'
 import projectProfiles from '@/data/projectProfiles'
+import hackathonProjects from '@/data/hackathonProjects'
 
 export const dynamic = 'force-static'
 
@@ -25,5 +26,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date().toISOString().split('T')[0],
   }))
 
-  return [...routes, ...projectRoutes, ...blogRoutes]
+  const hackathonRoutes = hackathonProjects.map((project) => ({
+    url: `${siteUrl}/hackathons/${project.id}`,
+    lastModified: new Date().toISOString().split('T')[0],
+  }))
+
+  return [...routes, ...projectRoutes, ...hackathonRoutes, ...blogRoutes]
 }

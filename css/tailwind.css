@@ -183,6 +183,66 @@
   scrollbar-width: none; /* Firefox */
 }
 
+.document-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #a8a1b4 #e5e7eb;
+}
+
+.dark .document-scrollbar {
+  scrollbar-color: #8b839b #374151;
+}
+
+.document-scrollbar:hover,
+.document-scrollbar:active {
+  scrollbar-color: var(--color-primary-500) #e5e7eb;
+}
+
+.dark .document-scrollbar:hover,
+.dark .document-scrollbar:active {
+  scrollbar-color: var(--color-primary-400) #374151;
+}
+
+.document-scrollbar::-webkit-scrollbar {
+  height: 10px;
+}
+
+.document-scrollbar::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: linear-gradient(
+    to bottom,
+    transparent 2px,
+    #e5e7eb 2px,
+    #e5e7eb 8px,
+    transparent 8px
+  );
+}
+
+.dark .document-scrollbar::-webkit-scrollbar-track {
+  background: linear-gradient(
+    to bottom,
+    transparent 2px,
+    #374151 2px,
+    #374151 8px,
+    transparent 8px
+  );
+}
+
+.document-scrollbar::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-color: #a8a1b4;
+  background-clip: padding-box;
+}
+
+.dark .document-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #8b839b;
+}
+
+.document-scrollbar::-webkit-scrollbar-thumb:hover,
+.document-scrollbar::-webkit-scrollbar-thumb:active {
+  background-color: var(--color-primary-500);
+}
+
 /* https://stackoverflow.com/questions/61083813/how-to-avoid-internal-autofill-selected-style-to-be-applied */
 input:-webkit-autofill,
 input:-webkit-autofill:focus {
